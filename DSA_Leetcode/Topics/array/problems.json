@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-01T15:05:10.385Z",
+  "updatedAt": "2026-12-19T18:57:18.843Z",
   "problems": [
     {
       "frontendId": "35",
@@ -364,6 +364,26 @@
           "path": "DSA_Leetcode/1547-minimum-cost-to-cut-a-stick/1547-minimum-cost-to-cut-a-stick.cpp",
           "sha": "ec0fb908437ecc3cd8813a8d13d7e3aa24315241",
           "lastSyncedAt": "2026-08-30T16:43:13.993Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
+          "path": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
+          "sha": "e1ad22e66aeeda73912e776d064d12278106a66f",
+          "lastSyncedAt": "2026-12-19T18:57:18.843Z"
         }
       ]
     },
