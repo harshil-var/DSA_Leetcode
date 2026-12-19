@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "two-pointers",
-    "name": "Two Pointers"
+    "name": "Two Pointers",
+    "tagId": "9"
   },
-  "updatedAt": "2026-09-19T19:14:16.337Z",
+  "updatedAt": "2026-12-19T18:57:18.843Z",
   "problems": [
     {
       "frontendId": "167",
@@ -23,6 +24,26 @@
           "path": "DSA_Leetcode/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
           "sha": "45fb1a7da68095084ff1db58f5b81480c7e3b632",
           "lastSyncedAt": "2026-09-07T17:36:22.664Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
+          "path": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
+          "sha": "e1ad22e66aeeda73912e776d064d12278106a66f",
+          "lastSyncedAt": "2026-12-19T18:57:18.843Z"
         }
       ]
     },
