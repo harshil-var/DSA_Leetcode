@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-22T22:23:34.060Z",
+  "updatedAt": "2026-12-19T18:57:18.843Z",
   "problems": [
     {
       "frontendId": "139",
@@ -64,6 +64,26 @@
           "path": "DSA_Leetcode/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.cpp",
           "sha": "4a8b9a4b17397dadb2ce45a4ef21407b2b98b73f",
           "lastSyncedAt": "2026-09-29T19:55:28.995Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
+          "path": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
+          "sha": "e1ad22e66aeeda73912e776d064d12278106a66f",
+          "lastSyncedAt": "2026-12-19T18:57:18.843Z"
         }
       ]
     },
