@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T18:57:18.843Z",
+  "updatedAt": "2026-12-21T17:45:47.508Z",
   "problems": [
     {
       "frontendId": "35",
@@ -384,6 +384,26 @@
           "path": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "e1ad22e66aeeda73912e776d064d12278106a66f",
           "lastSyncedAt": "2026-12-19T18:57:18.843Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "DSA_Leetcode/2104-sum-of-subarray-ranges/",
+      "readmePath": "DSA_Leetcode/2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2104-sum-of-subarray-ranges.cpp",
+          "path": "DSA_Leetcode/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.cpp",
+          "sha": "9b5a5438334b10f438259318acf2a0b1072aa15c",
+          "lastSyncedAt": "2026-12-21T17:45:47.508Z"
         }
       ]
     },
