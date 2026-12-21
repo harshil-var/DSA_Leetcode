@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T17:45:47.508Z",
+  "updatedAt": "2026-12-21T17:46:32.630Z",
   "problems": [
     {
       "frontendId": "35",
@@ -524,6 +524,26 @@
           "path": "DSA_Leetcode/3619-count-islands-with-total-value-divisible-by-k/3619-count-islands-with-total-value-divisible-by-k.cpp",
           "sha": "e72cf4133368a145bfd18be092279d4a91778677",
           "lastSyncedAt": "2026-11-01T15:05:10.385Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "DSA_Leetcode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "DSA_Leetcode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
+          "path": "DSA_Leetcode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
+          "sha": "25c9cb4ddaf9edaf305bbbe79027e9a29caf3b97",
+          "lastSyncedAt": "2026-12-21T17:46:32.630Z"
         }
       ]
     },
