@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "dynamic-programming",
-    "name": "Dynamic Programming"
+    "name": "Dynamic Programming",
+    "tagId": "13"
   },
-  "updatedAt": "2026-09-12T14:14:39.976Z",
+  "updatedAt": "2026-12-21T17:46:32.630Z",
   "problems": [
     {
       "frontendId": "70",
@@ -143,6 +144,26 @@
           "path": "DSA_Leetcode/1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.cpp",
           "sha": "75fffc6af53591873e1c9ee31ba86294d7191e66",
           "lastSyncedAt": "2026-08-21T17:44:07.364Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "DSA_Leetcode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "DSA_Leetcode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
+          "path": "DSA_Leetcode/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
+          "sha": "25c9cb4ddaf9edaf305bbbe79027e9a29caf3b97",
+          "lastSyncedAt": "2026-12-21T17:46:32.630Z"
         }
       ]
     }
