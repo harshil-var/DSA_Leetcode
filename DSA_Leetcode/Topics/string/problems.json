@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T18:57:18.843Z",
+  "updatedAt": "2026-12-24T09:19:27.463Z",
   "problems": [
     {
       "frontendId": "139",
@@ -84,6 +84,26 @@
           "path": "DSA_Leetcode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
           "sha": "e1ad22e66aeeda73912e776d064d12278106a66f",
           "lastSyncedAt": "2026-12-19T18:57:18.843Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2060",
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "problemName": "2060-check-if-an-original-string-exists-given-two-encoded-strings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+      "folderPath": "DSA_Leetcode/2060-check-if-an-original-string-exists-given-two-encoded-strings/",
+      "readmePath": "DSA_Leetcode/2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
+          "path": "DSA_Leetcode/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
+          "sha": "0b907996033f94bebba9c1dec64531bbcfcd6b13",
+          "lastSyncedAt": "2026-12-24T09:19:27.463Z"
         }
       ]
     },
