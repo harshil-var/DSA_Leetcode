@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T17:46:32.630Z",
+  "updatedAt": "2026-12-24T09:19:27.463Z",
   "problems": [
     {
       "frontendId": "70",
@@ -144,6 +144,26 @@
           "path": "DSA_Leetcode/1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.cpp",
           "sha": "75fffc6af53591873e1c9ee31ba86294d7191e66",
           "lastSyncedAt": "2026-08-21T17:44:07.364Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2060",
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "problemName": "2060-check-if-an-original-string-exists-given-two-encoded-strings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+      "folderPath": "DSA_Leetcode/2060-check-if-an-original-string-exists-given-two-encoded-strings/",
+      "readmePath": "DSA_Leetcode/2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
+          "path": "DSA_Leetcode/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp",
+          "sha": "0b907996033f94bebba9c1dec64531bbcfcd6b13",
+          "lastSyncedAt": "2026-12-24T09:19:27.463Z"
         }
       ]
     },
