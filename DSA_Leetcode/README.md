@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 48 | 16 | 29 | 3 |
+| 49 | 16 | 30 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 26 |
+| 1 days | 3 days | 27 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-07 | 4 |
 | 2026-09-08 | 1 |
 | 2026-09-09 | 1 |
 | 2026-09-12 | 3 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 1 |
 | 2026-12-21 | 2 |
 | 2026-12-24 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 60% |
-| Binary Tree | 12 | 25% |
-| Hash Table | 12 | 25% |
-| Tree | 12 | 25% |
-| Depth-First Search | 11 | 23% |
-| Breadth-First Search | 9 | 19% |
-| Dynamic Programming | 9 | 19% |
-| Matrix | 9 | 19% |
-| Math | 8 | 17% |
-| String | 7 | 15% |
+| Array | 29 | 59% |
+| Binary Tree | 12 | 24% |
+| Depth-First Search | 12 | 24% |
+| Hash Table | 12 | 24% |
+| Tree | 12 | 24% |
+| Breadth-First Search | 10 | 20% |
+| Dynamic Programming | 9 | 18% |
+| Math | 9 | 18% |
+| Matrix | 9 | 18% |
+| String | 7 | 14% |
 
 ## Topics
 
@@ -55,12 +55,12 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 12 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 9 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 10 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Counting](Topics/counting/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 11 |
+| [Depth-First Search](Topics/depth-first-search/) | 12 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 9 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 12 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 9 |
 | [Memoization](Topics/memoization/) | 5 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
