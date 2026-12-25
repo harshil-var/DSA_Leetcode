@@ -2,10 +2,31 @@
   "version": 1,
   "topic": {
     "slug": "bit-manipulation",
-    "name": "Bit Manipulation"
+    "name": "Bit Manipulation",
+    "tagId": "19"
   },
-  "updatedAt": "2026-09-06T20:24:57.300Z",
+  "updatedAt": "2026-12-25T19:44:30.839Z",
   "problems": [
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "DSA_Leetcode/0672-bulb-switcher-ii/",
+      "readmePath": "DSA_Leetcode/0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0672-bulb-switcher-ii.cpp",
+          "path": "DSA_Leetcode/0672-bulb-switcher-ii/0672-bulb-switcher-ii.cpp",
+          "sha": "4d3f6354c33175f412c4189ecd9633a8c1819eb4",
+          "lastSyncedAt": "2026-12-25T19:44:30.839Z"
+        }
+      ]
+    },
     {
       "frontendId": "3568",
       "title": "Minimum Moves to Clean the Classroom",
