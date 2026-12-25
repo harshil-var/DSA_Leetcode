@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-11-01T15:05:10.385Z",
+  "updatedAt": "2026-12-25T19:44:30.839Z",
   "problems": [
     {
       "frontendId": "104",
@@ -84,6 +84,26 @@
           "path": "DSA_Leetcode/0407-trapping-rain-water-ii/0407-trapping-rain-water-ii.cpp",
           "sha": "e606e29ecde96811fb3b79d8c38344823da5ca47",
           "lastSyncedAt": "2026-08-21T12:24:35.418Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "DSA_Leetcode/0672-bulb-switcher-ii/",
+      "readmePath": "DSA_Leetcode/0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0672-bulb-switcher-ii.cpp",
+          "path": "DSA_Leetcode/0672-bulb-switcher-ii/0672-bulb-switcher-ii.cpp",
+          "sha": "4d3f6354c33175f412c4189ecd9633a8c1819eb4",
+          "lastSyncedAt": "2026-12-25T19:44:30.839Z"
         }
       ]
     },
