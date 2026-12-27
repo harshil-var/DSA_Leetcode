@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 49 | 16 | 30 | 3 |
+| 50 | 17 | 30 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 27 |
+| 2 days | 3 days | 28 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-08 | 1 |
 | 2026-09-09 | 1 |
 | 2026-09-12 | 3 |
 | 2026-09-13 | 2 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 2 |
 | 2026-12-24 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 59% |
+| Array | 29 | 58% |
 | Binary Tree | 12 | 24% |
 | Depth-First Search | 12 | 24% |
 | Hash Table | 12 | 24% |
 | Tree | 12 | 24% |
 | Breadth-First Search | 10 | 20% |
+| Math | 10 | 20% |
 | Dynamic Programming | 9 | 18% |
-| Math | 9 | 18% |
 | Matrix | 9 | 18% |
-| String | 7 | 14% |
+| String | 8 | 16% |
 
 ## Topics
 
@@ -70,17 +70,18 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 12 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
-| [Math](Topics/math/) | 9 |
+| [Math](Topics/math/) | 10 |
 | [Matrix](Topics/matrix/) | 9 |
 | [Memoization](Topics/memoization/) | 5 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
+| [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 7 |
+| [String](Topics/string/) | 8 |
 | [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 3 |
