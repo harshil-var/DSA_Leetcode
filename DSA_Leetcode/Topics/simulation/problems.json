@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-27T13:51:08.813Z",
+  "problems": [
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "DSA_Leetcode/3894-traffic-signal-color/",
+      "readmePath": "DSA_Leetcode/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "DSA_Leetcode/3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "aa65bdffb90852bb2d9bdf145255617dfd0211b1",
+          "lastSyncedAt": "2026-12-27T13:51:08.813Z"
+        }
+      ]
+    }
+  ]
+}
