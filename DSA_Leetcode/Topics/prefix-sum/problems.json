@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "prefix-sum",
-    "name": "Prefix Sum"
+    "name": "Prefix Sum",
+    "tagId": "61068"
   },
-  "updatedAt": "2026-09-04T13:52:07.153Z",
+  "updatedAt": "2026-12-29T11:19:48.239Z",
   "problems": [
     {
       "frontendId": "713",
@@ -43,6 +44,26 @@
           "path": "DSA_Leetcode/3903-smallest-stable-index-i/3903-smallest-stable-index-i.cpp",
           "sha": "0bb3c348e5db8bc898b4a3046f0c9fa1a0cb0531",
           "lastSyncedAt": "2026-09-04T13:52:07.153Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3964",
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "problemName": "3964-minimum-lights-to-illuminate-a-road",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+      "folderPath": "DSA_Leetcode/3964-minimum-lights-to-illuminate-a-road/",
+      "readmePath": "DSA_Leetcode/3964-minimum-lights-to-illuminate-a-road/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3964-minimum-lights-to-illuminate-a-road.cpp",
+          "path": "DSA_Leetcode/3964-minimum-lights-to-illuminate-a-road/3964-minimum-lights-to-illuminate-a-road.cpp",
+          "sha": "77a9de3c5ad2c5503a5aa4c80ef05f80a1498d94",
+          "lastSyncedAt": "2026-12-29T11:19:48.239Z"
         }
       ]
     }
